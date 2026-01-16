@@ -1,0 +1,7 @@
+{
+  "name": "smartspend",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
